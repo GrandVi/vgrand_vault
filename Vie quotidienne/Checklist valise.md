@@ -32,7 +32,7 @@ Petite checklist classique lorsque l'on rentre pour un WE au BO par exemple.
 - [x] Chemise
 
 ## 🏃 Affaires de running/rando
-- [ ] Chaussures (Running + Trail ?)
+- [x] Chaussures (Running + Trail ?)
 - [x] Montre + Cardio
 - [x] T-shirt + Short + Boxer + Chaussettes
 - [x] Pull de sport
