@@ -4,17 +4,17 @@ Petite checklist classique lorsque l'on rentre pour un WE au BO par exemple.
 
 ---
 ## 👜 Affaires perso
-- [x] Porte-feuille
+- [ ] Porte-feuille
 - [x] Papiers voiture
 - [x] Clefs (Bar sur Loup, BO, Voiture, ...)
 - [x] Bullet-journal
 - [x] Trousse + Affaires BUJO
-- [x] Ordinateur
-- [x] Téléphone
-- [x] Écouteurs
-- [x] Chargeurs (Ordi + Tel + Montre)
+- [ ] Ordinateur
+- [ ] Téléphone
+- [ ] Écouteurs
+- [ ] Chargeurs (Ordi + Tel + Montre)
 - [x] Bouquins
-- [x] Disque dur externe
+- [ ] Disque dur externe
 - [x] Lunettes de soleil
 - [x] Appareil photo
 - [x] Trépied
@@ -32,7 +32,7 @@ Petite checklist classique lorsque l'on rentre pour un WE au BO par exemple.
 - [x] Chemise
 
 ## 🏃 Affaires de running/rando
-- [x] Chaussures (Running + Trail ?)
+- [ ] Chaussures (Running + Trail ?)
 - [x] Montre + Cardio
 - [x] T-shirt + Short + Boxer + Chaussettes
 - [x] Pull de sport
