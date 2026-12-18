@@ -65,6 +65,6 @@
 
 ## À vérifier avant de fermer la valise
 
-- [ ] Confirmer l’accès à une machine à laver et la disponibilité du lit, du linge et de la chaise haute
+- [x] Confirmer l’accès à une machine à laver et la disponibilité du lit, du linge et de la chaise haute
 - [ ] Vérifier la météo et la disponibilité des couches sur place
 - [ ] Mettre les affaires de la première nuit dans une poche facile d’accès
