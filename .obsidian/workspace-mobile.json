@@ -20,8 +20,19 @@
               "icon": "lucide-file",
               "title": "Checklist valise"
             }
+          },
+          {
+            "id": "2d189e9ee0847e89",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "Nouvel onglet"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -153,11 +164,11 @@
       "bases:Créer une nouvelle base": false
     }
   },
-  "active": "6958b61ed06e5935",
+  "active": "2d189e9ee0847e89",
   "lastOpenFiles": [
+    "Vie quotidienne/Checklist valise.md",
     "Sport - Divers/Guide des tailles - Sport.md",
     "Idées cadeaux perso/Liste cadeaux.md",
-    "Vie quotidienne/Checklist valise.md",
     "Musculation/_resources/Notes_-_Fundamentals_principles_of_Strength_Training.resources/unknown_filename.png",
     "ToDo Mariage.md",
     "Discours mariage.md",
