@@ -1,4 +1,4 @@
-# Checklist vacanc
+
 
 > Les quantités de vêtements supposent une lessive vers le milieu du séjour. Sans lessive, prévoir 14 hauts, 7 à 10 bas, 4 à 5 pyjamas et 14 à 16 paires de chaussettes et sous-vêtements ou bodies.
 
@@ -12,7 +12,7 @@
 - [ ] 8 à 10 culottes ou bodies, selon ses habitudes
 - [ ] 1 veste adaptée à la météo
 - [ ] 1 paire de chaussures déjà portée et, si utile, 1 paire de rechange
-- [ ] 1 sac pour le linge sale
+- [x] 1 sac pour le linge sale
 
 ## Change et toilette
 
