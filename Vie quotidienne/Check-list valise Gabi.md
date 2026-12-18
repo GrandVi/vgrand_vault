@@ -17,11 +17,11 @@
 ## Change et toilette
 
 - [ ] Couches de jour et de nuit, si besoin. Compter sa consommation habituelle × 14, avec quelques couches de marge, ou emporter 2 à 3 jours de stock si tu peux en acheter sur place.
-- [ ] Lingettes ou cotons et trousse de change
-- [ ] Tapis à langer pliable et sacs pour couches ou vêtements mouillés
-- [ ] Pot ou réducteur de toilettes si elle l’utilise
-- [ ] Brosse à dents, dentifrice et brosse à cheveux
-- [ ] Gel lavant, crème habituelle et serviette si elle n’est pas fournie
+- [x] Lingettes ou cotons et trousse de change
+- [x] Tapis à langer pliable et sacs pour couches ou vêtements mouillés
+- [x] Pot ou réducteur de toilettes si elle l’utilise
+- [x] Brosse à dents, dentifrice et brosse à cheveux
+- [x] Gel lavant, crème habituelle et serviette si elle n’est pas fournie
 
 ## Sommeil
 
