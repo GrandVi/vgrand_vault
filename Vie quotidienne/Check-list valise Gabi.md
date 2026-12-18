@@ -36,13 +36,13 @@
 - [ ] Couverts et gobelet habituels si utiles
 - [ ] Lait habituel et biberon si elle les utilise
 - [ ] En-cas familiers pour le trajet et l’arrivée
-- [ ] Chaise haute ou rehausseur si nécessaire et indisponible sur place
+- [x] Chaise haute ou rehausseur si nécessaire et indisponible sur place
 
 ## Santé et papiers
 
-- [ ] Carnet de santé et informations d’assurance maladie utiles au séjour
-- [ ] Pièce d’identité et documents requis selon la destination
-- [ ] Traitements habituels et ordonnances si besoin
+- [x] Carnet de santé et informations d’assurance maladie utiles au séjour
+- [x] Pièce d’identité et documents requis selon la destination
+- [x] Traitements habituels et ordonnances si besoin
 - [ ] Thermomètre, compresses et pansements
 
 ## Sac du trajet, à garder à portée de main
