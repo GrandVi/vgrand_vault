@@ -13,12 +13,22 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Vie quotidienne/Sans titre.md",
+                "file": "Vie quotidienne/Checklist valise Gabi.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
               },
               "icon": "lucide-file",
-              "title": "Sans titre"
+              "title": "Checklist valise Gabi"
             }
           },
           {
@@ -110,7 +120,7 @@
         "state": {
           "type": "backlink",
           "state": {
-            "file": "Vie quotidienne/Sans titre.md",
+            "file": "Vie quotidienne/Checklist valise Gabi.md",
             "collapseAll": false,
             "extraContext": false,
             "sortOrder": "alphabetical",
@@ -168,7 +178,7 @@
   "active": "6958b61ed06e5935",
   "lastOpenFiles": [
     "Vie quotidienne/Checklist valise.md",
-    "Vie quotidienne/Sans titre.md",
+    "Vie quotidienne/Checklist valise Gabi.md",
     "Sans titre",
     "Sport - Divers/Guide des tailles - Sport.md",
     "Idées cadeaux perso/Liste cadeaux.md",
