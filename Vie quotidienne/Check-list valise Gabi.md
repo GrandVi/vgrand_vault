@@ -16,7 +16,7 @@
 
 ## Change et toilette
 
-- [ ] Couches de jour et de nuit, si besoin. Compter sa consommation habituelle × 14, avec quelques couches de marge, ou emporter 2 à 3 jours de stock si tu peux en acheter sur place.
+- [x] Couches de jour et de nuit, si besoin. Compter sa consommation habituelle × 14, avec quelques couches de marge, ou emporter 2 à 3 jours de stock si tu peux en acheter sur place.
 - [x] Lingettes ou cotons et trousse de change
 - [x] Tapis à langer pliable et sacs pour couches ou vêtements mouillés
 - [x] Pot ou réducteur de toilettes si elle l’utilise
@@ -26,7 +26,7 @@
 ## Sommeil
 
 - [ ] Doudou, tétines si utilisées et un exemplaire de secours si disponible
-- [ ] Gigoteuse ou couverture selon ses habitudes et la température
+- [x] Gigoteuse ou couverture selon ses habitudes et la température
 - [ ] Lit parapluie si nécessaire et 1 à 2 draps-housses adaptés
 - [ ] Veilleuse ou babyphone si utiles, avec chargeurs
 
@@ -34,7 +34,7 @@
 
 - [ ] Gourde et 2 bavoirs
 - [ ] Couverts et gobelet habituels si utiles
-- [ ] Lait habituel et biberon si elle les utilise
+- [x] Lait habituel et biberon si elle les utilise
 - [ ] En-cas familiers pour le trajet et l’arrivée
 - [x] Chaise haute ou rehausseur si nécessaire et indisponible sur place
 
@@ -43,7 +43,7 @@
 - [x] Carnet de santé et informations d’assurance maladie utiles au séjour
 - [x] Pièce d’identité et documents requis selon la destination
 - [x] Traitements habituels et ordonnances si besoin
-- [ ] Thermomètre, compresses et pansements
+- [x] Thermomètre, compresses et pansements
 
 ## Sac du trajet, à garder à portée de main
 
@@ -57,11 +57,11 @@
 ## Selon la météo, le transport et les activités
 
 - [ ] Soleil ou baignade — chapeau, lunettes de soleil, crème solaire, maillot et serviette
-- [ ] Piscine — couches de bain si besoin
+- [x] Piscine — couches de bain si besoin
 - [ ] Froid — manteau chaud, bonnet, moufles et vêtements à superposer
 - [ ] Pluie — imperméable et bottes
 - [ ] Balades — poussette ou porte-enfant selon le terrain
-- [ ] Trajets en voiture — siège auto adapté, y compris si voiture louée
+- [x] Trajets en voiture — siège auto adapté, y compris si voiture louée
 
 ## À vérifier avant de fermer la valise
 
