@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Vie quotidienne/Checklist valise Gabi.md",
+                "file": "Vie quotidienne/checklist-vacances-enfant-2-ans.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -28,7 +28,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Checklist valise Gabi"
+              "title": "checklist-vacances-enfant-2-ans"
             }
           },
           {
@@ -120,7 +120,7 @@
         "state": {
           "type": "backlink",
           "state": {
-            "file": "Vie quotidienne/Checklist valise Gabi.md",
+            "file": "Vie quotidienne/checklist-vacances-enfant-2-ans.md",
             "collapseAll": false,
             "extraContext": false,
             "sortOrder": "alphabetical",
@@ -175,11 +175,11 @@
       "bases:Créer une nouvelle base": false
     }
   },
-  "active": "c39703cfb0bffe4c",
+  "active": "6958b61ed06e5935",
   "lastOpenFiles": [
+    "Vie quotidienne/Checklist valise Gabi.md",
     "Vie quotidienne/checklist-vacances-enfant-2-ans.md",
     "Vie quotidienne/Checklist valise.md",
-    "Vie quotidienne/Checklist valise Gabi.md",
     "Sans titre",
     "Sport - Divers/Guide des tailles - Sport.md",
     "Idées cadeaux perso/Liste cadeaux.md",
