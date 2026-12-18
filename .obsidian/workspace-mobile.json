@@ -31,8 +31,7 @@
               "title": "Nouvel onglet"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -48,7 +47,9 @@
           "type": "file-explorer",
           "state": {
             "sortOrder": "byModifiedTime",
-            "autoReveal": false
+            "autoReveal": false,
+            "showSearch": false,
+            "searchQuery": ""
           },
           "icon": "lucide-folder-closed",
           "title": "Explorateur de fichiers"
@@ -60,7 +61,7 @@
         "state": {
           "type": "search",
           "state": {
-            "query": "Barefoot",
+            "query": "",
             "matchingCase": false,
             "explainSearch": false,
             "collapseAll": false,
@@ -97,7 +98,7 @@
         }
       }
     ],
-    "currentTab": 1
+    "currentTab": 0
   },
   "right": {
     "id": "8ffa82f09baf030d",
@@ -164,8 +165,9 @@
       "bases:Créer une nouvelle base": false
     }
   },
-  "active": "2d189e9ee0847e89",
+  "active": "c39703cfb0bffe4c",
   "lastOpenFiles": [
+    "Sans titre",
     "Vie quotidienne/Checklist valise.md",
     "Sport - Divers/Guide des tailles - Sport.md",
     "Idées cadeaux perso/Liste cadeaux.md",
