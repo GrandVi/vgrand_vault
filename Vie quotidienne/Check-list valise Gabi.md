@@ -7,9 +7,9 @@
 - [ ] 7 à 8 hauts adaptés à la météo
 - [ ] 4 à 5 bas (pantalons, leggings ou shorts)
 - [x] 2 pulls ou gilets
-- [ ] 3 pyjamas
+- [x] 3 pyjamas
 - [x] 8 à 10 paires de chaussettes
-- [ ] 8 à 10 culottes ou bodies, selon ses habitudes
+- [x] 8 à 10 culottes ou bodies, selon ses habitudes
 - [ ] 1 veste adaptée à la météo
 - [ ] 1 paire de chaussures déjà portée et, si utile, 1 paire de rechange
 - [x] 1 sac pour le linge sale
