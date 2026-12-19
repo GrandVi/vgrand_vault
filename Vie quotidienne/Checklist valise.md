@@ -13,11 +13,11 @@ Petite checklist classique lorsque l'on rentre pour un WE au BO par exemple.
 - [ ] Téléphone
 - [ ] Écouteurs
 - [ ] Chargeurs (Ordi + Tel + Montre)
-- [ ] Bouquins
+- [x] Bouquins
 - [ ] Disque dur externe
 - [ ] Lunettes de soleil
-- [ ] Appareil photo
-- [ ] Trépied
+- [x] Appareil photo
+- [x] Trépied
 
 ## 👕 Habits
 - [x] Affaires de toilette (Déo + Brosse à dent + Dentifrice + Cire + Gel douche)
