@@ -5,40 +5,40 @@ Petite checklist classique lorsque l'on rentre pour un WE au BO par exemple.
 ---
 ## 👜 Affaires perso
 - [ ] Porte-feuille
-- [x] Papiers voiture
-- [x] Clefs (Bar sur Loup, BO, Voiture, ...)
-- [x] Bullet-journal
-- [x] Trousse + Affaires BUJO
+- [ ] Papiers voiture
+- [ ] Clefs (Bar sur Loup, BO, Voiture, ...)
+- [ ] Bullet-journal
+- [ ] Trousse + Affaires BUJO
 - [ ] Ordinateur
 - [ ] Téléphone
 - [ ] Écouteurs
 - [ ] Chargeurs (Ordi + Tel + Montre)
-- [x] Bouquins
+- [ ] Bouquins
 - [ ] Disque dur externe
-- [x] Lunettes de soleil
-- [x] Appareil photo
-- [x] Trépied
+- [ ] Lunettes de soleil
+- [ ] Appareil photo
+- [ ] Trépied
 
 ## 👕 Habits
-- [x] Affaires de toilette (Déo + Brosse à dent + Dentifrice + Cire + Gel douche)
-- [x] Serviette
-- [x] T-shirts
-- [x] Pulls
-- [x] Caleçons
-- [x] Shorts
-- [x] Jeans
-- [x] Chaussettes
-- [x] Veste
-- [x] Chemise
+- [ ] Affaires de toilette (Déo + Brosse à dent + Dentifrice + Cire + Gel douche)
+- [ ] Serviette
+- [ ] T-shirts
+- [ ] Pulls
+- [ ] Caleçons
+- [ ] Shorts
+- [ ] Jeans
+- [ ] Chaussettes
+- [ ] Veste
+- [ ] Chemise
 
 ## 🏃 Affaires de running/rando
 - [ ] Chaussures (Running + Trail ?)
-- [x] Montre + Cardio
-- [x] T-shirt + Short + Boxer + Chaussettes
-- [x] Pull de sport
-- [x] Camelbak (+ gourdes ?)
+- [ ] Montre + Cardio
+- [ ] T-shirt + Short + Boxer + Chaussettes
+- [ ] Pull de sport
+- [ ] Camelbak (+ gourdes ?)
 - [x] Bâtons
-- [x] K-way
+- [ ] K-way
 - [x] Tour de cou
 - [x] Gants
 - [x] Pantalon de rando

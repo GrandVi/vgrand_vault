@@ -35,13 +35,18 @@
             "id": "2d189e9ee0847e89",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Vie quotidienne/Checklist valise.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "Nouvel onglet"
+              "title": "Checklist valise"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -175,10 +180,10 @@
       "bases:Créer une nouvelle base": false
     }
   },
-  "active": "6958b61ed06e5935",
+  "active": "2d189e9ee0847e89",
   "lastOpenFiles": [
-    "Vie quotidienne/Checklist valise Gabi.md",
     "Vie quotidienne/Check-list valise Gabi.md",
+    "Vie quotidienne/Checklist valise Gabi.md",
     "Vie quotidienne/Checklist valise.md",
     "Sans titre",
     "Sport - Divers/Guide des tailles - Sport.md",
