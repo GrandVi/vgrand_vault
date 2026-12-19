@@ -45,7 +45,8 @@
               "title": "Checklist valise"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -179,10 +180,10 @@
       "bases:Créer une nouvelle base": false
     }
   },
-  "active": "6958b61ed06e5935",
+  "active": "2d189e9ee0847e89",
   "lastOpenFiles": [
-    "Vie quotidienne/Checklist valise.md",
     "Vie quotidienne/Check-list valise Gabi.md",
+    "Vie quotidienne/Checklist valise.md",
     "Vie quotidienne/Checklist valise Gabi.md",
     "Sans titre",
     "Sport - Divers/Guide des tailles - Sport.md",

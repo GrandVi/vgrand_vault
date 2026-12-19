@@ -9,10 +9,10 @@ Petite checklist classique lorsque l'on rentre pour un WE au BO par exemple.
 - [ ] Clefs (Bar sur Loup, BO, Voiture, ...)
 - [ ] Bullet-journal
 - [ ] Trousse + Affaires BUJO
-- [ ] Ordinateur
-- [ ] Téléphone
-- [ ] Écouteurs
-- [ ] Chargeurs (Ordi + Tel + Montre)
+- [x] Ordinateur
+- [x] Téléphone
+- [x] Écouteurs
+- [x] Chargeurs (Ordi + Tel + Montre)
 - [x] Bouquins
 - [ ] Disque dur externe
 - [ ] Lunettes de soleil
