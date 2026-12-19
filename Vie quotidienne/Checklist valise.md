@@ -20,7 +20,7 @@ Petite checklist classique lorsque l'on rentre pour un WE au BO par exemple.
 - [ ] Trépied
 
 ## 👕 Habits
-- [ ] Affaires de toilette (Déo + Brosse à dent + Dentifrice + Cire + Gel douche)
+- [x] Affaires de toilette (Déo + Brosse à dent + Dentifrice + Cire + Gel douche)
 - [ ] Serviette
 - [ ] T-shirts
 - [ ] Pulls
