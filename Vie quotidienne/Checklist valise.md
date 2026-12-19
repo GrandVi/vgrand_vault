@@ -35,13 +35,13 @@ Petite checklist classique lorsque l'on rentre pour un WE au BO par exemple.
 - [ ] Chaussures (Running + Trail ?)
 - [ ] Montre + Cardio
 - [ ] T-shirt + Short + Boxer + Chaussettes
-- [ ] Pull de sport
+- [x] Pull de sport
 - [ ] Camelbak (+ gourdes ?)
 - [x] Bâtons
 - [ ] K-way
-- [ ] Tour de cou
-- [ ] Gants
-- [ ] Pantalon de rando
+- [x] Tour de cou
+- [x] Gants
+- [x] Pantalon de rando
 - [ ] Frontale
 - [x] Casquette
 
