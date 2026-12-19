@@ -28,7 +28,7 @@
 - [ ] Doudou, tétines si utilisées et un exemplaire de secours si disponible
 - [x] Gigoteuse ou couverture selon ses habitudes et la température
 - [ ] Lit parapluie si nécessaire et 1 à 2 draps-housses adaptés
-- [ ] Veilleuse ou babyphone si utiles, avec chargeurs
+- [x] Veilleuse ou babyphone si utiles, avec chargeurs
 
 ## Repas
 
