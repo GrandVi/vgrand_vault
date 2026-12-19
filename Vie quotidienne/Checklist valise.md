@@ -39,10 +39,10 @@ Petite checklist classique lorsque l'on rentre pour un WE au BO par exemple.
 - [ ] Camelbak (+ gourdes ?)
 - [x] Bâtons
 - [ ] K-way
-- [x] Tour de cou
-- [x] Gants
-- [x] Pantalon de rando
-- [x] Frontale
+- [ ] Tour de cou
+- [ ] Gants
+- [ ] Pantalon de rando
+- [ ] Frontale
 - [x] Casquette
 
 ## 🚴 Affaires de vélo
